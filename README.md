@@ -94,7 +94,7 @@ Learned query optimization techniques
 Applied SQL concepts to real-world datasets
 
 👤 Author
-Manoj S
+Manoj S V
 B.E – Signal Processing
 Velammal College of Engineering and Technology
 
