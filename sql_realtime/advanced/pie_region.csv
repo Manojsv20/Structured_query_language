@@ -1,0 +1,104 @@
+customer,region,Net_sales_in_million,pct
+Amazon,APAC,57.41,12.989
+"Atliq Exclusive",APAC,51.58,11.670
+"Atliq e Store",APAC,36.97,8.364
+Leader,APAC,24.52,5.548
+Sage,APAC,22.85,5.170
+Neptune,APAC,21.01,4.753
+Electricalsocity,APAC,16.25,3.676
+Synthetic,APAC,14.14,3.199
+Propel,APAC,14.14,3.199
+Flipkart,APAC,12.96,2.932
+Novus,APAC,12.91,2.921
+Expression,APAC,12.90,2.919
+Girias,APAC,11.30,2.557
+"Vijay Sales",APAC,11.27,2.550
+Ebay,APAC,11.14,2.520
+"Reliance Digital",APAC,11.10,2.511
+Electricalslytical,APAC,11.08,2.507
+Lotus,APAC,10.53,2.382
+Ezone,APAC,10.30,2.330
+Viveks,APAC,10.09,2.283
+Croma,APAC,9.88,2.235
+Zone,APAC,6.91,1.563
+"Acclaimed Stores",APAC,5.79,1.310
+Taobao,APAC,4.31,0.975
+Digimarket,APAC,3.97,0.898
+"Forward Stores",APAC,3.83,0.867
+Insight,APAC,3.61,0.817
+Sound,APAC,3.44,0.778
+"Surface Stores",APAC,2.78,0.629
+"Logic Stores",APAC,2.21,0.500
+"Epic Stores",APAC,1.93,0.437
+Path,APAC,1.92,0.434
+Control,APAC,1.62,0.367
+"Nomad Stores",APAC,1.55,0.351
+All-Out,APAC,1.06,0.240
+"Electricalsbea Stores",APAC,0.95,0.215
+"Flawless Stores",APAC,0.90,0.204
+"Info Stores",APAC,0.89,0.201
+"Atliq e Store",EU,19.83,9.875
+"Amazon ",EU,19.77,9.845
+"Atliq Exclusive",EU,13.39,6.668
+UniEuro,EU,9.63,4.795
+Expert,EU,8.38,4.173
+"Chip 7",EU,7.23,3.600
+"Radio Popular",EU,6.95,3.461
+"Media Markt",EU,6.88,3.426
+Elkjøp,EU,6.76,3.366
+Sorefoz,EU,6.13,3.052
+Coolblue,EU,5.59,2.784
+Elite,EU,5.41,2.694
+Boulanger,EU,5.32,2.649
+Mbit,EU,5.18,2.579
+Euronics,EU,5.10,2.540
+"Electricalsquipo Stores",EU,4.75,2.365
+Electricalslytical,EU,4.56,2.271
+"Atlas Stores",EU,4.16,2.072
+"Logic Stores",EU,4.10,2.042
+Chiptec,EU,3.93,1.957
+Fnac-Darty,EU,3.77,1.877
+"Epic Stores",EU,3.53,1.758
+"Electricalslance Stores",EU,3.07,1.529
+"Argos (Sainsbury's)",EU,2.97,1.479
+Power,EU,2.60,1.295
+"Currys (Dixons Carphone)",EU,2.43,1.210
+"Electricalsara Stores",EU,2.42,1.205
+Sound,EU,2.25,1.120
+Synthetic,EU,1.96,0.976
+Flipkart,EU,1.94,0.966
+"Integration Stores",EU,1.88,0.936
+Relief,EU,1.70,0.847
+Billa,EU,1.65,0.822
+"Reliance Digital",EU,1.65,0.822
+"Unity Stores",EU,1.60,0.797
+Otto,EU,1.57,0.782
+Saturn,EU,1.56,0.777
+"Info Stores",EU,1.51,0.752
+"Forward Stores",EU,1.48,0.737
+Notebillig,EU,1.47,0.732
+"Flawless Stores",EU,1.47,0.732
+Digimarket,EU,1.44,0.717
+"Premium Stores",EU,1.39,0.692
+Nova,EU,0.46,0.229
+"Amazon ",LATAM,1.54,48.734
+"Atliq e Store",LATAM,1.09,34.494
+"Electricalsbea Stores",LATAM,0.53,16.772
+Amazon,NA,30.31,17.034
+"Atliq Exclusive",NA,14.95,8.402
+walmart,NA,12.63,7.098
+"Atliq e Store",NA,12.42,6.980
+Costco,NA,12.19,6.851
+Staples,NA,11.49,6.457
+Flipkart,NA,10.35,5.817
+Path,NA,9.10,5.114
+Ebay,NA,8.74,4.912
+"Acclaimed Stores",NA,8.53,4.794
+Control,NA,8.48,4.766
+BestBuy,NA,8.26,4.642
+"Circuit City",NA,8.11,4.558
+"Radio Shack",NA,7.12,4.001
+Sage,NA,4.22,2.372
+"Nomad Stores",NA,3.73,2.096
+"Premium Stores",NA,3.70,2.079
+Relief,NA,3.61,2.029

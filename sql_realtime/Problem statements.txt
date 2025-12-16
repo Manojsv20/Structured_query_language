@@ -1,0 +1,9 @@
+As a product owner, I want to generate a report of individual product sales (aggregated on a monthly basis at the product code level) for Croma India customer for  FY-2021 so that i can track individual product sales and run further analytics on it in excel
+
+The report should have the  following fields 
+-- 1.months
+-- 2.product name 
+-- 3.variants
+-- 4.sold quantity
+-- 5.gross price per item
+-- 6.gross price total
